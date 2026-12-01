@@ -1,0 +1,33 @@
+{
+ "tanggal": "2026-12-01",
+ "picks": [
+  {
+   "kode": "DMAS",
+   "aksi": "beli",
+   "harga": 169.0,
+   "pe": "4.1",
+   "waktu": "22:00"
+  },
+  {
+   "kode": "LSIP",
+   "aksi": "beli",
+   "harga": 1555.0,
+   "pe": "4.6",
+   "waktu": "22:00"
+  },
+  {
+   "kode": "DKFT",
+   "aksi": "beli",
+   "harga": 720.0,
+   "pe": "4.9",
+   "waktu": "22:00"
+  },
+  {
+   "kode": "BSSR",
+   "aksi": "beli",
+   "harga": 4910.0,
+   "pe": "4.9",
+   "waktu": "22:00"
+  }
+ ]
+}
