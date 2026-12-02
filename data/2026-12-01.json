@@ -28,6 +28,111 @@
    "harga": 4910.0,
    "pe": "4.9",
    "waktu": "22:00"
+  },
+  {
+   "kode": "PGAS",
+   "aksi": "beli",
+   "harga": 1590.0,
+   "pe": "5.6",
+   "waktu": "23:26"
+  },
+  {
+   "kode": "ERAA",
+   "aksi": "beli",
+   "harga": 545.0,
+   "pe": "5.7",
+   "waktu": "23:26"
+  },
+  {
+   "kode": "PTBA",
+   "aksi": "beli",
+   "harga": 3090.0,
+   "pe": "6.1",
+   "waktu": "23:26"
+  },
+  {
+   "kode": "INDF",
+   "aksi": "beli",
+   "harga": 7300.0,
+   "pe": "6.1",
+   "waktu": "23:26"
+  },
+  {
+   "kode": "ADRO",
+   "aksi": "beli",
+   "harga": 2600.0,
+   "pe": "6.2",
+   "waktu": "23:26"
+  },
+  {
+   "kode": "BTPS",
+   "aksi": "beli",
+   "harga": 1110.0,
+   "pe": "6.3",
+   "waktu": "23:26"
+  },
+  {
+   "kode": "AALI",
+   "aksi": "beli",
+   "harga": 9200.0,
+   "pe": "7.0",
+   "waktu": "23:26"
+  },
+  {
+   "kode": "ICBP",
+   "aksi": "beli",
+   "harga": 7200.0,
+   "pe": "10.2",
+   "waktu": "23:26"
+  },
+  {
+   "kode": "ULTJ",
+   "aksi": "beli",
+   "harga": 2010.0,
+   "pe": "11.0",
+   "waktu": "23:26"
+  },
+  {
+   "kode": "ASGR",
+   "aksi": "beli",
+   "harga": 2440.0,
+   "pe": "11.8",
+   "waktu": "23:26"
+  },
+  {
+   "kode": "INTP",
+   "aksi": "beli",
+   "harga": 6300.0,
+   "pe": "11.9",
+   "waktu": "23:26"
+  },
+  {
+   "kode": "PKPK",
+   "aksi": "beli",
+   "harga": 6800.0,
+   "pe": "53.3",
+   "waktu": "23:26"
+  },
+  {
+   "kode": "SEMA",
+   "aksi": "beli",
+   "harga": 320.0,
+   "pe": "83.6",
+   "waktu": "23:26"
+  },
+  {
+   "kode": "ESSA",
+   "aksi": "patah_tren",
+   "harga": 540.0,
+   "pe": "7.7",
+   "waktu": "23:26"
+  },
+  {
+   "kode": "RMKE",
+   "aksi": "patah_tren",
+   "harga": 312.0,
+   "pe": "14.9",
+   "waktu": "23:26"
   }
  ]
 }
