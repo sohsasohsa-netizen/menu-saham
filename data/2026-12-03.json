@@ -1,0 +1,47 @@
+{
+ "tanggal": "2026-12-03",
+ "picks": [
+  {
+   "kode": "DKFT",
+   "aksi": "beli",
+   "harga": 715.0,
+   "pe": "4.9",
+   "waktu": "22:26"
+  },
+  {
+   "kode": "BSSR",
+   "aksi": "beli",
+   "harga": 4970.0,
+   "pe": "4.9",
+   "waktu": "22:26"
+  },
+  {
+   "kode": "ADRO",
+   "aksi": "beli",
+   "harga": 2610.0,
+   "pe": "6.2",
+   "waktu": "22:26"
+  },
+  {
+   "kode": "PTBA",
+   "aksi": "beli",
+   "harga": 3200.0,
+   "pe": "6.3",
+   "waktu": "22:26"
+  },
+  {
+   "kode": "AALI",
+   "aksi": "beli",
+   "harga": 9550.0,
+   "pe": "7.2",
+   "waktu": "22:26"
+  },
+  {
+   "kode": "ASGR",
+   "aksi": "beli",
+   "harga": 2300.0,
+   "pe": "11.2",
+   "waktu": "22:26"
+  }
+ ]
+}
