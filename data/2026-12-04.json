@@ -1,0 +1,131 @@
+{
+ "tanggal": "2026-12-04",
+ "picks": [
+  {
+   "kode": "DMAS",
+   "aksi": "beli",
+   "harga": 164.0,
+   "pe": "4.0",
+   "waktu": "23:51"
+  },
+  {
+   "kode": "LSIP",
+   "aksi": "beli",
+   "harga": 1560.0,
+   "pe": "4.6",
+   "waktu": "23:51"
+  },
+  {
+   "kode": "BSSR",
+   "aksi": "beli",
+   "harga": 4970.0,
+   "pe": "4.9",
+   "waktu": "23:51"
+  },
+  {
+   "kode": "DKFT",
+   "aksi": "beli",
+   "harga": 730.0,
+   "pe": "5.0",
+   "waktu": "23:51"
+  },
+  {
+   "kode": "PGAS",
+   "aksi": "beli",
+   "harga": 1605.0,
+   "pe": "5.6",
+   "waktu": "23:51"
+  },
+  {
+   "kode": "ADRO",
+   "aksi": "beli",
+   "harga": 2600.0,
+   "pe": "6.2",
+   "waktu": "23:51"
+  },
+  {
+   "kode": "PTBA",
+   "aksi": "beli",
+   "harga": 3160.0,
+   "pe": "6.2",
+   "waktu": "23:51"
+  },
+  {
+   "kode": "INDF",
+   "aksi": "beli",
+   "harga": 7425.0,
+   "pe": "6.2",
+   "waktu": "23:51"
+  },
+  {
+   "kode": "AALI",
+   "aksi": "beli",
+   "harga": 9700.0,
+   "pe": "7.4",
+   "waktu": "23:51"
+  },
+  {
+   "kode": "POWR",
+   "aksi": "beli",
+   "harga": 860.0,
+   "pe": "8.3",
+   "waktu": "23:51"
+  },
+  {
+   "kode": "ICBP",
+   "aksi": "beli",
+   "harga": 7225.0,
+   "pe": "10.2",
+   "waktu": "23:51"
+  },
+  {
+   "kode": "ULTJ",
+   "aksi": "beli",
+   "harga": 2000.0,
+   "pe": "10.9",
+   "waktu": "23:51"
+  },
+  {
+   "kode": "ASGR",
+   "aksi": "beli",
+   "harga": 2300.0,
+   "pe": "11.2",
+   "waktu": "23:51"
+  },
+  {
+   "kode": "INTP",
+   "aksi": "beli",
+   "harga": 6275.0,
+   "pe": "11.9",
+   "waktu": "23:51"
+  },
+  {
+   "kode": "PKPK",
+   "aksi": "beli",
+   "harga": 6700.0,
+   "pe": "52.5",
+   "waktu": "23:51"
+  },
+  {
+   "kode": "SEMA",
+   "aksi": "beli",
+   "harga": 364.0,
+   "pe": "95.0",
+   "waktu": "23:51"
+  },
+  {
+   "kode": "GULA",
+   "aksi": "beli",
+   "harga": 810.0,
+   "pe": "9000.0",
+   "waktu": "23:51"
+  },
+  {
+   "kode": "HRME",
+   "aksi": "beli",
+   "harga": 53.0,
+   "pe": "N/A",
+   "waktu": "23:51"
+  }
+ ]
+}
