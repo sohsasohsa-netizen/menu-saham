@@ -1,0 +1,40 @@
+{
+ "tanggal": "2026-12-07",
+ "picks": [
+  {
+   "kode": "DMAS",
+   "aksi": "beli",
+   "harga": 163.0,
+   "pe": "4.0",
+   "waktu": "20:32"
+  },
+  {
+   "kode": "LSIP",
+   "aksi": "beli",
+   "harga": 1550.0,
+   "pe": "4.5",
+   "waktu": "20:32"
+  },
+  {
+   "kode": "BSSR",
+   "aksi": "beli",
+   "harga": 4950.0,
+   "pe": "4.9",
+   "waktu": "20:32"
+  },
+  {
+   "kode": "DKFT",
+   "aksi": "beli",
+   "harga": 760.0,
+   "pe": "5.2",
+   "waktu": "20:32"
+  },
+  {
+   "kode": "PGAS",
+   "aksi": "beli",
+   "harga": 1585.0,
+   "pe": "5.6",
+   "waktu": "20:32"
+  }
+ ]
+}
