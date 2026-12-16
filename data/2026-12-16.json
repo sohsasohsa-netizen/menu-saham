@@ -1,0 +1,33 @@
+{
+ "tanggal": "2026-12-16",
+ "picks": [
+  {
+   "kode": "INDF",
+   "aksi": "beli",
+   "harga": 7175.0,
+   "pe": "6.0",
+   "waktu": "21:27"
+  },
+  {
+   "kode": "ITMG",
+   "aksi": "beli",
+   "harga": 24900.0,
+   "pe": "6.9",
+   "waktu": "21:27"
+  },
+  {
+   "kode": "AALI",
+   "aksi": "beli",
+   "harga": 9525.0,
+   "pe": "7.2",
+   "waktu": "21:27"
+  },
+  {
+   "kode": "ACES",
+   "aksi": "beli",
+   "harga": 366.0,
+   "pe": "7.8",
+   "waktu": "21:27"
+  }
+ ]
+}
