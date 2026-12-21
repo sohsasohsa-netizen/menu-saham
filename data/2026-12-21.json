@@ -1,0 +1,61 @@
+{
+ "tanggal": "2026-12-21",
+ "picks": [
+  {
+   "kode": "SRTG",
+   "aksi": "beli",
+   "harga": 1785.0,
+   "pe": "5.2",
+   "waktu": "22:44"
+  },
+  {
+   "kode": "PGAS",
+   "aksi": "beli",
+   "harga": 1560.0,
+   "pe": "5.5",
+   "waktu": "22:44"
+  },
+  {
+   "kode": "DKFT",
+   "aksi": "beli",
+   "harga": 730.0,
+   "pe": "5.5",
+   "waktu": "22:44"
+  },
+  {
+   "kode": "ADRO",
+   "aksi": "beli",
+   "harga": 2380.0,
+   "pe": "5.6",
+   "waktu": "22:44"
+  },
+  {
+   "kode": "INDF",
+   "aksi": "beli",
+   "harga": 7275.0,
+   "pe": "6.1",
+   "waktu": "22:44"
+  },
+  {
+   "kode": "ITMG",
+   "aksi": "beli",
+   "harga": 25050.0,
+   "pe": "7.0",
+   "waktu": "22:44"
+  },
+  {
+   "kode": "AALI",
+   "aksi": "beli",
+   "harga": 9375.0,
+   "pe": "7.1",
+   "waktu": "22:44"
+  },
+  {
+   "kode": "ACES",
+   "aksi": "beli",
+   "harga": 380.0,
+   "pe": "8.1",
+   "waktu": "22:44"
+  }
+ ]
+}
