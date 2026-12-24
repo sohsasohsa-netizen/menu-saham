@@ -1,0 +1,117 @@
+{
+ "tanggal": "2026-12-24",
+ "picks": [
+  {
+   "kode": "BSSR",
+   "aksi": "beli",
+   "harga": 5100.0,
+   "pe": "5.1",
+   "waktu": "07:10"
+  },
+  {
+   "kode": "SRTG",
+   "aksi": "beli",
+   "harga": 1770.0,
+   "pe": "5.2",
+   "waktu": "07:10"
+  },
+  {
+   "kode": "DKFT",
+   "aksi": "beli",
+   "harga": 710.0,
+   "pe": "5.4",
+   "waktu": "07:10"
+  },
+  {
+   "kode": "PGAS",
+   "aksi": "beli",
+   "harga": 1565.0,
+   "pe": "5.5",
+   "waktu": "07:10"
+  },
+  {
+   "kode": "ADRO",
+   "aksi": "beli",
+   "harga": 2370.0,
+   "pe": "5.6",
+   "waktu": "07:10"
+  },
+  {
+   "kode": "INDF",
+   "aksi": "beli",
+   "harga": 7250.0,
+   "pe": "6.1",
+   "waktu": "07:10"
+  },
+  {
+   "kode": "ITMG",
+   "aksi": "beli",
+   "harga": 24925.0,
+   "pe": "6.9",
+   "waktu": "07:10"
+  },
+  {
+   "kode": "AALI",
+   "aksi": "beli",
+   "harga": 9350.0,
+   "pe": "7.1",
+   "waktu": "07:10"
+  },
+  {
+   "kode": "ACES",
+   "aksi": "beli",
+   "harga": 376.0,
+   "pe": "8.0",
+   "waktu": "07:10"
+  },
+  {
+   "kode": "ASGR",
+   "aksi": "beli",
+   "harga": 2210.0,
+   "pe": "10.7",
+   "waktu": "07:10"
+  },
+  {
+   "kode": "ULTJ",
+   "aksi": "beli",
+   "harga": 1975.0,
+   "pe": "10.8",
+   "waktu": "07:10"
+  },
+  {
+   "kode": "INTP",
+   "aksi": "beli",
+   "harga": 5900.0,
+   "pe": "11.2",
+   "waktu": "07:10"
+  },
+  {
+   "kode": "PKPK",
+   "aksi": "beli",
+   "harga": 7075.0,
+   "pe": "55.4",
+   "waktu": "07:10"
+  },
+  {
+   "kode": "AYAM",
+   "aksi": "beli",
+   "harga": 555.0,
+   "pe": "94.7",
+   "waktu": "07:10"
+  },
+  {
+   "kode": "DEWI",
+   "aksi": "beli",
+   "harga": 288.0,
+   "pe": "109.9",
+   "waktu": "07:10"
+  },
+  {
+   "kode": "GULA",
+   "aksi": "beli",
+   "harga": 870.0,
+   "pe": "9666.7",
+   "waktu": "07:10"
+  }
+ ]
+}
